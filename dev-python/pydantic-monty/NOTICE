@@ -1,0 +1,25 @@
+================================================================================
+NOTICE — pydantic-monty Vendored Build Assets
+================================================================================
+
+Package : pydantic-monty
+Version : 0.0.18
+Homepage: https://github.com/pydantic/monty
+
+This directory holds the two build assets the overlay ebuild fetches by URL
+(moved here from ha-bleeding-edge's files/ so the overlay repo tree stays
+lean). Consumed by dev-python/pydantic-monty in the ha-bleeding-edge overlay.
+
+  pydantic-monty-0.0.18-vendor.tar.xz
+      Complete checksummed cargo vendor set (378 crates.io crates, plus the
+      21 crates upstream pulls from a personal ruff fork) produced from the
+      released PyPI sdist with `cargo vendor --versioned-dirs`, per the
+      procedure documented in the ebuild.
+
+  ruff-6aaa91ac2b269df1414954ccd5134f0e6f5c6d30.tar.gz
+      GitHub archive of samuelcolvin/ruff at the revision upstream's
+      Cargo.toml pins; the ebuild's cargo config replaces that git source
+      with this tree.
+
+Nothing has been modified; all components carry their own open-source
+licenses (MIT, Apache-2.0, BSD, etc.).
